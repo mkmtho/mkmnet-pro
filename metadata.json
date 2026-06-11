@@ -1,0 +1,6 @@
+{
+  "name": "Mkmnet Pro",
+  "description": "Premium high-performance unthrottled TCP tunneling application. Bypasses carrier speed limits and redirects client traffic through safe low-latency socket tunnels with a downloadable Windows installer companion built-in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

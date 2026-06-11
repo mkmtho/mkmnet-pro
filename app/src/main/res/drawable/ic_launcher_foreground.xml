@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Glow for the Shield -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,40 L54,28 L74,40 L74,60 C74,74 54,84 54,84 C54,84 34,74 34,60 Z"
+        android:strokeWidth="4.0"
+        android:strokeColor="#2210B981" />
+
+    <!-- Protected Tunnel Shield with Linear Gradient -->
+    <path
+        android:pathData="M34,40 L54,28 L74,40 L74,60 C74,74 54,84 54,84 C54,84 34,74 34,60 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="74"
+                android:endY="84"
+                android:startX="34"
+                android:startY="28"
+                android:type="linear">
+                <item
+                    android:color="#10B981"
+                    android:offset="0.0" />
+                <item
+                    android:color="#06B6D4"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Speed Lightning Bolt in White Core -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,38 L44,55 L52,55 L49,72 L64,51 L55,51 Z" />
+        
+    <!-- Orbital Acceleration Orbits -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M65,30 A15,15 0 0,1 70,35"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,78 A15,15 0 0,1 38,73"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF" />
+</vector>
